@@ -85,7 +85,7 @@ entrypoints @ file:///C:/ci/entrypoints_1649926621128/work
 et-xmlfile==1.1.0
 fastjsonschema @ file:///C:/Users/BUILDE~1/AppData/Local/Temp/abs_ebruxzvd08/croots/recipe/python-fastjsonschema_1661376484940/work
 filelock @ file:///opt/conda/conda-bld/filelock_1647002191454/work
-Fiona==1.9.4.post1
+Fiona==1.10b2
 flake8 @ file:///opt/conda/conda-bld/flake8_1648129545443/work
 Flask==2.3.2
 flatbuffers==24.3.25
