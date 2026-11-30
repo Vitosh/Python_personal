@@ -104,7 +104,7 @@ glob2 @ file:///home/linux1/recipes/ci/glob2_1610991677669/work
 google-pasta==0.2.0
 greenlet @ file:///C:/ci/greenlet_1628888275363/work
 grpcio==1.66.1
-h11==0.14.0
+h11==0.16.0
 h5py==3.11.0
 HeapDict @ file:///Users/ktietz/demo/mc3/conda-bld/heapdict_1630598515714/work
 holoviews @ file:///C:/Windows/TEMP/abs_fb9d2988-9681-46b6-b9ab-190cfecd15d7uinyq_4z/croots/recipe/holoviews_1658171511842/work
