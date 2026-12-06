@@ -207,7 +207,7 @@ numexpr @ file:///C:/Windows/Temp/abs_e2036a32-9fe9-47f3-a04c-dbb1c232ba4b334exi
 numpy==2.0.2
 numpydoc @ file:///C:/Windows/TEMP/abs_30799058-86dd-4401-b621-d172137a4d87_ra3twm7/croots/recipe/numpydoc_1657529873713/work
 olefile @ file:///Users/ktietz/demo/mc3/conda-bld/olefile_1629805411829/work
-opencv-python==4.8.0.74
+opencv-python==4.8.1.78
 openpyxl==3.0.10
 opt-einsum==3.3.0
 optree==0.12.1
