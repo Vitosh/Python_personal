@@ -136,7 +136,7 @@ itsdangerous==2.1.2
 jdcal @ file:///Users/ktietz/demo/mc3/conda-bld/jdcal_1630584345063/work
 jedi @ file:///C:/ci/jedi_1644315428289/work
 jellyfish @ file:///C:/ci/jellyfish_1647962783748/work
-Jinja2==3.1.2
+Jinja2==3.1.6
 jinja2-time @ file:///opt/conda/conda-bld/jinja2-time_1649251842261/work
 jmespath @ file:///Users/ktietz/demo/mc3/conda-bld/jmespath_1630583964805/work
 joblib @ file:///tmp/build/80754af9/joblib_1635411271373/work
